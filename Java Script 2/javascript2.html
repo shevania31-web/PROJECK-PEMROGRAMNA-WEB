@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilangan Ganjil Java Script</title>
+</head>
+<body>
+    <script>
+      var masukan = window.prompt("Masukan Bilangan Bulat :");
+
+      if ( masukan != null) {
+        var angka = Number(masukan);
+        if (masukan.trim() == "" || Number.isNaN(angka)) {
+          window.alert("Input Bukan Angka.");
+        } else if (!Number.isInteger(angka)) {
+          window.alert("Masukan Bilangan Bulat.");
+        } else if (angka % 2 == 0) {
+          window.alert(angka + "adalah bilangan genap.");
+        } else {
+          windows.alert(angka + "adalah bilangan ganjil.");
+        }
+      }
+    </script>
+</body>
+</html>

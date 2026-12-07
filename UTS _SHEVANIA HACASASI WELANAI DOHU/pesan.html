@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan - AyamSegar</title>
+    <link rel="stylesheet" href="produk.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Form Pemesanan Ayam</h1>
+            <nav>
+                <a href="utama.html">Beranda</a> |
+                <a href="produk.html">Daftar Produk &amp; Harga</a> |
+                <a href="pesan.html">Form Pemesanan</a> |
+                <a href="kontak.html">Kontak &amp; Profil</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="form-order">
+        <div class="container">
+            <h2>Isi Data Pembelian</h2>
+            <form action="pesan.html" method="get">
+                <p>
+                    <label for="nama">Nama Pembeli:</label><br>
+                    <input type="text" id="nama" name="nama" autofocus required pattern="[A-Za-z\s]{3,50}" title="Masukkan nama minimal 3 huruf tanpa angka">
+                </p>
+
+                <p>
+                    <label for="nohp">Nomor HP / WhatsApp (10-13 digit angka):</label><br>
+                    <input type="tel" id="nohp" name="nohp" required pattern="[0-9]{10,13}" title="Masukkan 10 sampai 13 digit angka">
+                </p>
+
+                <p>
+                    <label for="kodepos">Kode Pos (5 digit angka):</label><br>
+                    <input type="text" id="kodepos" name="kodepos" required pattern="[0-9]{5}" title="Masukkan 5 digit kode pos">
+                </p>
+
+                <p>
+                    <label for="jenis">Pilih Produk Ayam:</label><br>
+                    <select id="jenis" name="jenis">
+                        <option value="Ayam Broiler Utuh">Ayam Broiler Utuh - Rp36.000</option>
+                        <option value="Dada Ayam Fillet">Dada Ayam Fillet - Rp28.000</option>
+                        <option value="Paha Bawah">Paha Bawah / Drumstick - Rp24.000</option>
+                        <option value="Sayap Ayam Segar">Sayap Ayam Segar - Rp21.000</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="jumlah">Jumlah (kg / pack):</label><br>
+                    <input type="number" id="jumlah" name="jumlah" value="1" min="1" max="50" required>
+                </p>
+
+                <p>
+                    <label for="catatan">Alamat &amp; Catatan Potongan:</label><br>
+                    <textarea id="catatan" name="catatan" rows="3" cols="40" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit" class="tombol">Kirim Pesanan</button>
+                    <button type="reset">Bersihkan</button>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AyamSegar</p>
+        </div>
+    </footer>
+
+</body>
+</html>
